@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Shopping Cart | Studio17 Braids</title>
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <section class="cart-page">
+      <h1>Your Shopping Cart</h1>
+
+      <table class="cart-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+
+            <th>Price</th>
+
+            <th>Quantity</th>
+
+            <th>Total</th>
+
+            <th>Remove</th>
+          </tr>
+        </thead>
+
+        <tbody id="cartItems"></tbody>
+      </table>
+
+      <div class="cart-summary">
+        <h2>Subtotal: GH₵ <span id="subtotal">0.00</span></h2>
+
+        <a href="checkout.html" class="btn-primary"> Proceed to Checkout </a>
+      </div>
+    </section>
+
+    <script src="js/cart.js"></script>
+  </body>
+</html>

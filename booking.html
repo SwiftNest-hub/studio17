@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Book Appointment | Studio17 Braids</title>
+
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <section class="booking-page" id="booking">
+      <div class="booking-container">
+        <h1>Book Your Appointment</h1>
+
+        <p>Choose your preferred service and available time.</p>
+
+        <form id="bookingForm">
+          <label> Full Name </label>
+
+          <input type="text" id="name" required />
+
+          <label> Phone Number </label>
+
+          <input type="tel" id="phone" required />
+
+          <label> Select Service </label>
+
+          <select id="service">
+            <option>Knotless Braids</option>
+
+            <option>Boho Braids</option>
+
+            <option>Cornrows</option>
+
+            <option>Wig Installation</option>
+
+            <option>Hair Treatment</option>
+          </select>
+
+          <label> Select Date </label>
+
+          <input type="date" id="date" required />
+
+          <label> Select Time </label>
+
+          <select id="time">
+            <option>9:00 AM</option>
+
+            <option>11:00 AM</option>
+
+            <option>1:00 PM</option>
+
+            <option>3:00 PM</option>
+
+            <option>5:00 PM</option>
+          </select>
+
+          <button type="submit" class="btn-primary">
+            Send Booking Request
+          </button>
+        </form>
+
+        <div id="bookingMessage"></div>
+      </div>
+    </section>
+
+    <script src="js/app.js"></script>
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+      <div class="footer-grid">
+        <div>
+          <h3>Studio17 Braids</h3>
+
+          <p>Luxury Braiding, Premium Wigs, Hair Care Products.</p>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+
+          <ul>
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#services">Services</a></li>
+
+            <li><a href="#booking">Booking</a></li>
+
+            <li><a href="#shop">Shop</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Opening Hours</h3>
+
+          <p>Mon - Sat 8:00 AM - 7:00 PM</p>
+        </div>
+
+        <div>
+          <h3>Follow Us</h3>
+
+          <div class="socials">
+            <i class="fab fa-instagram"></i>
+
+            <i class="fab fa-facebook"></i>
+
+            <i class="fab fa-whatsapp"></i>
+          </div>
+        </div>
+      </div>
+
+      <p class="copyright">©️ 2026 Studio17 Braids. All Rights Reserved.</p>
+      <b>
+        <i> <h3 class="pow">Powered by: wearebuild</h3></i>
+      </b>
+    </footer>
+  </body>
+</html>
